@@ -985,6 +985,7 @@ p {
   .builder-side,
   .builder-main {
     overflow: visible;
+    min-height: auto;
   }
   .b-list {
     max-height: 200px;
